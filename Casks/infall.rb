@@ -1,6 +1,6 @@
 cask "infall" do
-  version "1.3.1,11"
-  sha256 "45eecd6d4d9575587e1b47eed431ee69c76d00ee5fff0ee99fbadc633ec583aa"
+  version "1.3.2,12"
+  sha256 "94dfa97359c45351f7dcaf1368bea6ac6ed6efa7d59d891c21de3ee002973388"
 
   url "https://infallmac.com/downloads/Infall-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Infall"
